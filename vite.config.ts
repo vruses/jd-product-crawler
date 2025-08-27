@@ -1,6 +1,7 @@
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import tailwindcss from "@tailwindcss/vite";
 import vue from "@vitejs/plugin-vue";
 import { defineConfig } from "vite";
 import monkey from "vite-plugin-monkey";
@@ -17,10 +18,11 @@ export default defineConfig({
 	},
 	plugins: [
 		vue(),
+		tailwindcss(),
 		monkey({
 			entry: "src/main.ts",
 			userscript: {
-				name: "哔哩免登录看评论+1080p视频+免弹窗",
+				name: "jd",
 				version: "1.2.4",
 				description:
 					"通过拦截一些特定 Bilibili 接口请求或响应，让你的体验能够像登录用户一样丝滑",

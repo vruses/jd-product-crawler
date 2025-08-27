@@ -1,8 +1,9 @@
 <template>
-<div style="width: 100px;height: 100px;background-color: red;"></div>
+<Button>123</Button>
 </template>
 
 <script lang="ts" setup>
+import { Button } from "@/components/ui/button";
 </script>
 
 <style lang="scss" scoped>
