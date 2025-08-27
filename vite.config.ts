@@ -17,18 +17,20 @@ export default defineConfig({
 		},
 	},
 	plugins: [
-		vue(),
+		vue() as any,
 		tailwindcss(),
 		monkey({
 			entry: "src/main.ts",
 			userscript: {
-				name: "jd",
-				version: "1.2.4",
-				description:
-					"通过拦截一些特定 Bilibili 接口请求或响应，让你的体验能够像登录用户一样丝滑",
+				name: "jd-product-crawler",
+				version: "1.0.0",
+				description: "采集京东表格数据",
 				grant: "none",
 				namespace: "vruses",
-				match: ["*://vcpps.jd.com/sub_itemleft/price/initPriceListPage"],
+				match: [
+					"*://vcpps.jd.com/sub_itemleft/price/initPriceListPage",
+					"*://www.baidu.com/*",
+				],
 				"run-at": "document-start",
 			},
 			server: { open: false },

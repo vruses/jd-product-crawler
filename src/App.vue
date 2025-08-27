@@ -1,11 +1,7 @@
 <template>
-<Button>123</Button>
+<FloatPanel></FloatPanel>
 </template>
 
 <script lang="ts" setup>
-import { Button } from "@/components/ui/button";
+import FloatPanel from "@/widgets/FloatPanel.vue";
 </script>
-
-<style lang="scss" scoped>
-
-</style>
