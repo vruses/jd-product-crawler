@@ -13,5 +13,5 @@
 import { ref } from "vue";
 import { Button } from "@/components/ui/button";
 import { Power, PowerOff } from "lucide-vue-next";
-let isActive = ref(false);
+let isActive = ref(true);
 </script>
