@@ -20,3 +20,4 @@ export type Ware = {
 	price: number;
 	startTime: number;
 };
+export type WareDTO = Omit<Ware, "startTime"> & { startTime: string };

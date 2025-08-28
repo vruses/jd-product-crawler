@@ -27,10 +27,7 @@ export default defineConfig({
 				description: "采集京东表格数据",
 				grant: "none",
 				namespace: "vruses",
-				match: [
-					"*://vcpps.jd.com/sub_itemleft/price/initPriceListPage",
-					"*://www.baidu.com/*",
-				],
+				match: ["*://vcpps.jd.com/sub_itemleft/price/initPriceListPage"],
 				"run-at": "document-start",
 			},
 			server: { open: false },

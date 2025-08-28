@@ -1,3 +1,5 @@
+import { Ware } from "@/intercept/result.type";
+
 type Callback<T> = (data: T) => void;
 
 class Observer<T> {
@@ -37,6 +39,6 @@ class Observer<T> {
 	}
 }
 
-const observer = new Observer<unknown>();
+const observer = new Observer<Ware[]>();
 
 export default observer;
